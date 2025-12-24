@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: #fff;
+}
+
+/* HEADER */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero span {
+    color: #ffce54;
+}
+
+/* NOW PLAYING */
+.now-playing {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.player-card {
+    margin: 30px auto;
+    max-width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+}
+
+.album-art {
+    height: 200px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    margin-bottom: 20px;
+}
+
+.song-info h3 {
+    font-size: 1.3rem;
+}
+
+.song-info p {
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+
+/* CONTROLS */
+.controls button {
+    border: none;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 1.2rem;
+    margin: 0 10px;
+    padding: 12px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.controls .play {
+    background: #ffce54;
+    color: #000;
+}
+
+.controls button:hover {
+    transform: scale(1.1);
+}
+
+/* PLAYLIST */
+.playlist {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.track {
+    padding: 25px;
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.15);
+    transition: transform 0.3s;
+}
+
+.track:hover {
+    transform: translateY(-10px);
+}
+
+/* MULTICOLOR CARDS */
+.chill {
+    border-left: 5px solid #4ecbff;
+}
+
+.pop {
+    border-left: 5px solid #ff4ecd;
+}
+
+.edm {
+    border-left: 5px solid #4effb8;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.25);
+}
